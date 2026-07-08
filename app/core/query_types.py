@@ -1,0 +1,13 @@
+"""集中定义 GovCopilot 当前支持的四类查询类型。"""
+
+QUERY_CASE_COUNT = "案件数量"
+QUERY_PENALTY_AMOUNT = "处罚金额"
+QUERY_REGION_RANKING = "区域排行"
+QUERY_TREND = "趋势分析"
+
+SUPPORTED_QUERY_TYPES = (
+    QUERY_CASE_COUNT,
+    QUERY_PENALTY_AMOUNT,
+    QUERY_REGION_RANKING,
+    QUERY_TREND,
+)
